@@ -1,0 +1,9 @@
+name = "safar-wordpress-theme"
+type = "javascript"
+main = "src/index.js"
+compatibility_date = "2026-05-28"
+
+[env.production]
+name = "safar-wordpress-theme-prod"
+route = "example.com/*"
+zone_id = "YOUR_ZONE_ID"
